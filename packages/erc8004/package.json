@@ -98,7 +98,7 @@
     "@types/node": "26.6.6",
     "publint": "0.3.25",
     "typescript": "7.0.2",
-    "viem": "2.58.1",
+    "viem": "2.58.4",
     "vite-plus": "1.7.0"
   },
   "peerDependencies": {
