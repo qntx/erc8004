@@ -95,11 +95,11 @@
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.5",
     "@qntx/tsconfig": "1.0.1",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "publint": "0.3.25",
     "typescript": "7.0.2",
-    "viem": "2.58.1",
-    "vite-plus": "1.7.0"
+    "viem": "2.58.8",
+    "vite-plus": "1.8.0"
   },
   "peerDependencies": {
     "viem": "^2.57.11"
