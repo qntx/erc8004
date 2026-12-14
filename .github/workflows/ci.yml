@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   ci:
-    uses: qntx/workflows/.github/workflows/ci-bun.yml@v2
+    uses: qntx/workflows/.github/workflows/ci-bun.yml@c463888f2634a5578e70c8924a2dd5ee983dff77 # v2.15.0
     permissions:
       contents: read
     # bun run lint → vp check + taplo + check-version + gen --check + parity
@@ -23,7 +23,7 @@ jobs:
     # bun run test → vp run -r test + repo-level scripts/*.test.ts
 
   rust:
-    uses: qntx/workflows/.github/workflows/ci-rust.yml@v2
+    uses: qntx/workflows/.github/workflows/ci-rust.yml@c463888f2634a5578e70c8924a2dd5ee983dff77 # v2.15.0
     permissions:
       contents: read
     with:
@@ -34,7 +34,7 @@ jobs:
       packages: erc8004
 
   cross:
-    uses: qntx/workflows/.github/workflows/ci-rust-cross.yml@v2
+    uses: qntx/workflows/.github/workflows/ci-rust-cross.yml@c463888f2634a5578e70c8924a2dd5ee983dff77 # v2.15.0
     permissions:
       contents: read
     with:
@@ -43,7 +43,7 @@ jobs:
       forbid-deps: tokio
 
   rust-minimal:
-    uses: qntx/workflows/.github/workflows/ci-rust.yml@v2
+    uses: qntx/workflows/.github/workflows/ci-rust.yml@c463888f2634a5578e70c8924a2dd5ee983dff77 # v2.15.0
     permissions:
       contents: read
     with:
